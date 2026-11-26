@@ -11,7 +11,7 @@ class ProductController extends Controller
 {
     public function index(){
         $data_toko = [
-            'nama_toko' => 'Muhamad Nuriza Ali',
+            'nama_toko' => 'Toko Kelompok 25',
             'alamat_toko' => 'Jl. Terus Jadian Kagak',
             'status_toko' => 'Belum Pasti'
         ];
